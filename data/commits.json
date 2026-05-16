@@ -1,0 +1,305 @@
+{
+  "generated_at": "2026-05-16T09:40:02+08:00",
+  "total_commits": 17,
+  "total_insertions": 18934,
+  "total_deletions": 4498,
+  "commits": [
+    {
+      "hash": "96cfd83eaf8e8a4019f2a484418718fbd8a817e1",
+      "hash_short": "96cfd83",
+      "date": "2026-04-16 09:27:34 +0800",
+      "author": "LHS Developer",
+      "message": "init: 首次提交 atlas-ai.top 全站代码",
+      "type": "init",
+      "files": [],
+      "files_changed": 26,
+      "insertions": 6245,
+      "deletions": 0
+    },
+    {
+      "hash": "c6343523285d258d6302747cf8976c0510013e64",
+      "hash_short": "c634352",
+      "date": "2026-04-16 09:27:58 +0800",
+      "author": "LHS Developer",
+      "message": "test snapshot script",
+      "type": "other",
+      "files": [
+        "snapshot.sh"
+      ],
+      "files_changed": 1,
+      "insertions": 25,
+      "deletions": 0
+    },
+    {
+      "hash": "81e6408e9e099260702271e12961b2b7afdb2fec",
+      "hash_short": "81e6408",
+      "date": "2026-04-16 09:28:56 +0800",
+      "author": "LHS Developer",
+      "message": "docs: 添加开发版本管理指南与自动化脚本",
+      "type": "docs",
+      "files": [
+        "DEPLOY_GUIDE.md",
+        "deploy.sh",
+        "status.sh"
+      ],
+      "files_changed": 3,
+      "insertions": 142,
+      "deletions": 0
+    },
+    {
+      "hash": "95bff3b739f9664158e8ef012f053a4c070c0564",
+      "hash_short": "95bff3b",
+      "date": "2026-04-16 09:37:58 +0800",
+      "author": "LHS Developer",
+      "message": "feat: 首页挂载全部 7 个 Web 项目入口",
+      "type": "feat",
+      "files": [
+        "index.html"
+      ],
+      "files_changed": 1,
+      "insertions": 61,
+      "deletions": 11
+    },
+    {
+      "hash": "481b3bbab4e913c871c7d2c1c9f379766037d5c9",
+      "hash_short": "481b3bb",
+      "date": "2026-04-16 09:41:59 +0800",
+      "author": "LHS Developer",
+      "message": "feat: 移除平行人生相关项目入口",
+      "type": "feat",
+      "files": [
+        "index.html"
+      ],
+      "files_changed": 1,
+      "insertions": 0,
+      "deletions": 30
+    },
+    {
+      "hash": "85009b416233a2a9e0deafea9a4c8b933a844b90",
+      "hash_short": "85009b4",
+      "date": "2026-04-16 09:53:18 +0800",
+      "author": "LHS Developer",
+      "message": "feat: 卫星追踪重写为璀璨太阳系模型（高亮版）",
+      "type": "feat",
+      "files": [
+        "satellites/index.html"
+      ],
+      "files_changed": 1,
+      "insertions": 371,
+      "deletions": 1649
+    },
+    {
+      "hash": "0a22e753aed7c8321d667ae36f5664e5effc4101",
+      "hash_short": "0a22e75",
+      "date": "2026-04-16 10:10:35 +0800",
+      "author": "LHS Developer",
+      "message": "feat: 太阳系+真实卫星双模式（椭圆轨道+地球卫星）",
+      "type": "feat",
+      "files": [
+        "satellites/data/all_sats.json",
+        "satellites/data/debris.json",
+        "satellites/data/index.json",
+        "satellites/data/payload.json",
+        "satellites/data/rocket_body.json",
+        "satellites/data/unknown.json",
+        "satellites/index.html"
+      ],
+      "files_changed": 7,
+      "insertions": 1331,
+      "deletions": 313
+    },
+    {
+      "hash": "9d8b2cfd75744d2630fd5f8bb969d03c1f7e49a6",
+      "hash_short": "9d8b2cf",
+      "date": "2026-04-16 12:58:25 +0800",
+      "author": "LHS Developer",
+      "message": "feat: 站点访问统计面板 + Works菜单隐蔽入口",
+      "type": "feat",
+      "files": [
+        ".gitignore",
+        "index.html",
+        "satellites/data/all_sats.json",
+        "satellites/data/debris.json",
+        "satellites/data/index.json",
+        "satellites/data/payload.json",
+        "satellites/data/rocket_body.json",
+        "satellites/data/unknown.json",
+        "satellites/index.html",
+        "stats/index.html",
+        "stats/update_stats.py"
+      ],
+      "files_changed": 11,
+      "insertions": 914,
+      "deletions": 43
+    },
+    {
+      "hash": "b910204b3fd264f74afd0a68fbbf366bceab11a3",
+      "hash_short": "b910204",
+      "date": "2026-04-16 13:02:00 +0800",
+      "author": "LHS Developer",
+      "message": "feat: Git 提交记录可视化页面 + Works菜单入口",
+      "type": "feat",
+      "files": [
+        ".gitignore",
+        "gitlog/index.html",
+        "gitlog/update_gitlog.py",
+        "index.html"
+      ],
+      "files_changed": 4,
+      "insertions": 497,
+      "deletions": 0
+    },
+    {
+      "hash": "8e6eea91af80e5fd74ff58f1fc9a5699d516400b",
+      "hash_short": "8e6eea9",
+      "date": "2026-04-16 13:59:11 +0800",
+      "author": "LHS Developer",
+      "message": "fix(timecapsule): sync top frozen date with date selector",
+      "type": "other",
+      "files": [
+        "timecapsule2018/index.html"
+      ],
+      "files_changed": 1,
+      "insertions": 98,
+      "deletions": 28
+    },
+    {
+      "hash": "50ca3b4d17704ca0ab9323fe17e190fcf253afa6",
+      "hash_short": "50ca3b4",
+      "date": "2026-04-16 15:04:49 +0800",
+      "author": "LHS Developer",
+      "message": "feat(stats): 整合服务器状态监控到数据面板",
+      "type": "other",
+      "files": [
+        "index.html",
+        "stats/index.html",
+        "stats/update_stats.py"
+      ],
+      "files_changed": 3,
+      "insertions": 659,
+      "deletions": 149
+    },
+    {
+      "hash": "9112465015ea24519b3f8dfb8972dab854f8acef",
+      "hash_short": "9112465",
+      "date": "2026-04-17 09:49:25 +0800",
+      "author": "LHS Developer",
+      "message": "feat: 更新文件穿梭舱逻辑、时间胶囊音乐功能与主站页面",
+      "type": "feat",
+      "files": [
+        "forum/api/data/forum.db",
+        "index.html",
+        "share/app.py",
+        "share/index.html",
+        "timecapsule2018/index.html"
+      ],
+      "files_changed": 5,
+      "insertions": 714,
+      "deletions": 452
+    },
+    {
+      "hash": "b4fb1a1af8aa5769cc32a2d8c8f4048d7fc2cf8c",
+      "hash_short": "b4fb1a1",
+      "date": "2026-04-17 10:08:03 +0800",
+      "author": "LHS Developer",
+      "message": "feat(stats): 添加服务器实时监控 API，修复 cron 任务并升级前端实时刷新",
+      "type": "other",
+      "files": [
+        "stats/api/app.py",
+        "stats/index.html"
+      ],
+      "files_changed": 2,
+      "insertions": 315,
+      "deletions": 11
+    },
+    {
+      "hash": "b34395513ff9de24e982adac7fa7f3ec84b4bbe2",
+      "hash_short": "b343955",
+      "date": "2026-04-20 17:20:13 +0800",
+      "author": "LHS Developer",
+      "message": "feat(hotrank): 新增热搜聚合项目，下线时间胶囊，全面 systemd 化",
+      "type": "other",
+      "files": [
+        ".gitignore",
+        "guide/assets/index-C0pP8uvp.js",
+        "guide/assets/index-CYry5Uwy.css",
+        "guide/index.html",
+        "hotrank/app.py",
+        "hotrank/config.py",
+        "hotrank/fetcher.py",
+        "hotrank/init_db.py",
+        "hotrank/requirements.txt",
+        "hotrank/static/style.css",
+        "hotrank/templates/index.html",
+        "index.html",
+        "timecapsule2018/index.html"
+      ],
+      "files_changed": 13,
+      "insertions": 656,
+      "deletions": 1316
+    },
+    {
+      "hash": "bb5875d525f891ea593ac634c462af5a6d2f7c7e",
+      "hash_short": "bb5875d",
+      "date": "2026-04-20 21:48:54 +0800",
+      "author": "LHS Developer",
+      "message": "refactor: 首页重构为 Moonshot 白色主题; fix: 热搜聚合自动刷新+后台定时抓取; feat: 上线时间胶囊",
+      "type": "refactor",
+      "files": [
+        "hotrank/app.py",
+        "hotrank/static/style.css",
+        "hotrank/templates/index.html",
+        "index.html",
+        "timecapsule2018"
+      ],
+      "files_changed": 5,
+      "insertions": 515,
+      "deletions": 385
+    },
+    {
+      "hash": "fea96051e3e4672b3750782c17ff0162955847c4",
+      "hash_short": "fea9605",
+      "date": "2026-04-24 16:38:23 +0800",
+      "author": "LHS Developer",
+      "message": "feat: add OpenRouter free models monitor + refactor works menu with categories",
+      "type": "feat",
+      "files": [
+        ".gitignore",
+        "index.html",
+        "openrouter/index.html"
+      ],
+      "files_changed": 3,
+      "insertions": 778,
+      "deletions": 111
+    },
+    {
+      "hash": "cc4ecf5e0b9815c7c7433ac19fe4ca2550c9d3c1",
+      "hash_short": "cc4ecf5",
+      "date": "2026-04-28 16:39:27 +0800",
+      "author": "LHS Developer",
+      "message": "feat: 批量上线多个灵感前端项目 + 修复 Pollinations API seed 越界问题",
+      "type": "feat",
+      "files": [
+        "arcade/index.html",
+        "dream-map/index.html",
+        "earth-now/app.js",
+        "earth-now/index.html",
+        "earth-now/style.css",
+        "hermes-weixin/index.html",
+        "hermes-weixin/qrcode.png",
+        "hermes-weixin/status.json",
+        "index.html",
+        "life-timeline/index.html",
+        "mind-universe/index.html",
+        "night-radio/index.html",
+        "planet-gravity/app.js",
+        "planet-gravity/index.html",
+        "planet-gravity/style.css",
+        "wheel-decide/index.html"
+      ],
+      "files_changed": 16,
+      "insertions": 5613,
+      "deletions": 0
+    }
+  ]
+}
